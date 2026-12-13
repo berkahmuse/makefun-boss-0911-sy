@@ -1,4 +1,5 @@
 # 2 PTO Days, 1 Surgery, $9 Pizza: We're 'Family'
+[![make.fun](https://make.fun/badge/u-jackxyz72-one-line-to-your-boss-you-d-never-send-9dba4e70.svg)](https://make.fun/bounty/u-jackxyz72-one-line-to-your-boss-you-d-never-send-9dba4e70)
 
 [![GitHub stars](https://img.shields.io/github/stars/berkahmuse/makefun-boss-0911-sy?style=flat-square)](https://github.com/berkahmuse/makefun-boss-0911-sy/stargazers)
 [![GitHub last commit](https://img.shields.io/github/last-commit/berkahmuse/makefun-boss-0911-sy?style=flat-square)](https://github.com/berkahmuse/makefun-boss-0911-sy/commits/main)
